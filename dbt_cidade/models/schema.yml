@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: dataset_cidade
+    tables:
+      - name: bronze_hospital
+      - name: bronze_escola
+      - name: bronze_estrada
+      - name: bronze_ponte
+      - name: bronze_casa

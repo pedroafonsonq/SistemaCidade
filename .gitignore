@@ -1,0 +1,15 @@
+# IDEs (IntelliJ, PyCharm, etc)
+.idea/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs e arquivos temporários
+logs/
+*.log
+
+# Credenciais (MUITO IMPORTANTE!)
+credenciais_bq.json
+
+# Backup do Astah
+*.bak
